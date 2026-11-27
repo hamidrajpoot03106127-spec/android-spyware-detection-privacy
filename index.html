@@ -31,7 +31,7 @@
   </div>
 
   <h2>1. What the app does</h2>
-  <p>Android Spyware Detection helps you find signs of spyware on your Android phone, lets you block chosen apps from using the internet (firewall), and creates PDF security reports.</p>
+  <p>Android Spyware Detection helps you find signs of spyware on your Android phone, shows which apps use your internet data, helps you block ads and trackers (Network Guard), and creates PDF security reports.</p>
 
   <h2>2. Information the app reads on your phone</h2>
   <p>To check your phone, the app reads the following <b>only on your device</b>:</p>
@@ -43,10 +43,13 @@
   </ul>
   <p>This information is <b>never sent</b> to us or to anyone else.</p>
 
-  <h2>3. Firewall (VPN)</h2>
-  <p>The firewall uses Android's <b>VpnService</b> to create a <b>local</b> VPN on your phone. It only receives traffic from the apps <b>you</b> choose to block, and drops that traffic so those apps cannot reach the internet.
-  The VPN does <b>not</b> send your traffic to any server, does not read the content of your communication, and does not collect browsing data.
-  The firewall log (which blocked app tried to connect, and to which address) is kept only in the app's memory on your phone.</p>
+  <h2>3. Network Guard (no VPN)</h2>
+  <p>Network Guard does <b>not</b> use a VPN and never sees the content of your internet traffic.</p>
+  <ul>
+    <li><b>Data use per app</b> — if you allow Usage Access, the app reads Android's own data-use counters (how many bytes each app used on Wi-Fi and mobile data, today, in the last 7 days and last night). These numbers are shown on your phone only.</li>
+    <li><b>Ad &amp; tracker blocker</b> — the app helps you turn on Android's built-in <b>Private DNS</b> setting with a public blocking service you choose (for example AdGuard DNS or Cloudflare). You switch it on and off yourself in Android Settings. Once on, your phone's DNS lookups go to that provider under its own privacy policy; our app is not involved and receives nothing.</li>
+    <li><b>New app alerts</b> — when a new app is installed, the app checks it on your phone and shows a notification.</li>
+  </ul>
 
   <h2>4. PDF reports</h2>
   <p>Reports are saved privately inside the app on your phone. They are only shared if <b>you</b> press Share and choose where to send them. You can delete them at any time.</p>
